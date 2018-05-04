@@ -39,6 +39,7 @@ Para a documentação dos parâmetros de envio de um requisição se adotou o se
   * **date**;
   * **datetime**;
   * **array**;
+  * **list**; (Para esse formato é requerido o parâmetro `accepted`)
   * **json** (Para esse formato é requerido o parâmetro `definition`);
 
 `required` -> Define se o parâmetro é ou não obrigatório;
@@ -46,6 +47,8 @@ Para a documentação dos parâmetros de envio de um requisição se adotou o se
 `example` -> Apresenta um exemplo de valor para o parâmetro;
 
 `description` -> Apresenta uma breve descrição para o parâmetro;
+
+`accepted` -> Listagem de valores válidos para um determinado campo
 
 `definition` -> Recebe um array de parâmetros com a definição dos mesmos e deve ser usado quando o tipo for **json**;
   
