@@ -54,7 +54,7 @@
   "ip_register": "127.0.0.1",
   "language": "pt-br",
   "comments": "Teste",
-  "active": true,
+  "status": "OK",
   "verified_at": null
 }
 ```
@@ -288,7 +288,7 @@
   "ip_register": "127.0.0.1",
   "language": "pt-br",
   "comments": "Teste",
-  "active": true,
+  "status": "NEW",
   "verified_at": null
 }
 ```

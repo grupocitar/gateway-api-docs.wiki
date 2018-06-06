@@ -5,6 +5,8 @@
 <a name="get-v1-assets-hash-retorna-um-asset-por-seu-identificador"></a>
 ## <strong><code>GET</code> /v1/assets/{hash}</strong> - Retorna um asset por seu identificador
 
+> Permission: assets.show
+
 <a name="get-v1-assets-hash-retorna-um-asset-por-seu-identificador-par-metros"></a>
 ### Parâmetros
 ```json
@@ -83,6 +85,8 @@
 
 <a name="post-v1-assets-cadastra-um-novo-asset"></a>
 ## <strong><code>POST</code> /v1/assets</strong> - Cadastra um novo Asset
+
+> Permission: assets.store
 
 <a name="post-v1-assets-cadastra-um-novo-asset-par-metros"></a>
 ### Parâmetros

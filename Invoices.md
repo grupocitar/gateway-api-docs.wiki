@@ -7,6 +7,8 @@
 <a name="get-v1-invoices-retorna-a-listagem-dos-invoices-para-o-usu-rio"></a>
 ## <strong><code>GET</code> /v1/invoices</strong> - Retorna a listagem dos invoices para o usuário
 
+> Required Permission: invoices.list
+
 <a name="get-v1-invoices-retorna-a-listagem-dos-invoices-para-o-usu-rio-par-metros"></a>
 ### Parâmetros
 ```json
@@ -136,6 +138,8 @@
 
 <a name="post-v1-invoices-cadastra-uma-nova-fatura"></a>
 ## <strong><code>POST</code> /v1/invoices</strong> - Cadastra uma nova fatura
+
+> Required Permission: invoices.store
 
 <a name="post-v1-invoices-cadastra-uma-nova-fatura-par-metros"></a>
 ### Parâmetros
@@ -372,6 +376,8 @@
 <a name="get-v1-invoices-hash-retorna-os-detalhes-de-uma-fatura-por-seu-identificador"></a>
 ## <strong><code>GET</code> /v1/invoices/{hash}</strong> - Retorna os detalhes de uma fatura por seu identificador
 
+> Required Permission: invoices.show
+
 <a name="get-v1-invoices-hash-retorna-os-detalhes-de-uma-fatura-por-seu-identificador-par-metros"></a>
 ### Parâmetros
 ```json
@@ -473,6 +479,8 @@
 
 <a name="delete-v1-invoices-hash-remove-uma-fatura-com-base-em-seu-identificador"></a>
 ## <strong><code>DELETE</code> /v1/invoices/{hash}</strong> - Remove uma fatura com base em seu identificador
+
+> Required Permission: invoices.destroy
 
 <a name="delete-v1-invoices-hash-remove-uma-fatura-com-base-em-seu-identificador-par-metros"></a>
 ### Parâmetros
