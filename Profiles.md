@@ -55,6 +55,7 @@
   "language": "pt-br",
   "comments": "Teste",
   "status": "OK",
+  "a2fa": false,
   "verified_at": null
 }
 ```
@@ -289,6 +290,7 @@
   "language": "pt-br",
   "comments": "Teste",
   "status": "NEW",
+  "a2fa": false,
   "verified_at": null
 }
 ```

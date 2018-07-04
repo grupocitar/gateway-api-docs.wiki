@@ -21,6 +21,14 @@
     "description": "Token válido"
   },
   {
+    "name": "gateway_unit_id",
+    "in": "query",
+    "type": "string",
+    "required": true,
+    "description": "Identificador da unidade de negócio do gateway",
+    "comment": "Para listar todos os invoices que se tem permissão, basta enviar esse parâmetro como 'all'"
+  },
+  {
     "name": "operation",
     "in": "query",
     "type": "list",
@@ -58,7 +66,7 @@
     "name": "include",
     "in": "query",
     "type": "list",
-    "accepted": ["user", "gatewayUnit", "referral", "transactions", "recharges", "blacklistPhones", "transfers", "bills"],
+    "accepted": ["user", "unit", "referral", "transactions", "recharges", "blacklistPhones", "transfers", "bills"],
     "required": false,
     "description": "Inclui relacionamentos separados por virgula"
   }
@@ -153,18 +161,18 @@
     "description": "Token válido"
   },
   {
-    "name": "reference",
-    "in": "formData",
-    "type": "string",
-    "required": false,
-    "description": "Identificador do cliente"
-  },
-  {
     "name": "gateway_unit_id",
     "in": "formData",
     "type": "string",
     "required": true,
     "description": "Identificador da unidade de negócio do gateway"
+  },
+  {
+    "name": "reference",
+    "in": "formData",
+    "type": "string",
+    "required": false,
+    "description": "Identificador do cliente"
   },
   {
     "name": "email",
@@ -256,7 +264,6 @@
 #### Exemplo de Envio com os campos obrigatórios:
 ```json
 {
-  "gateway_unit_id": "zkaabk",
   "fiat_amount": 1000
 }
 ```
@@ -265,8 +272,8 @@
 #### Exemplo de Envio com todos os campos:
 ```json
 {
+  "gateway_unit_id": "jkrpak",
   "reference": "legacy-id",
-  "gateway_unit_id": "jkrwao",
   "email": "ronaldo@fireguard.com.br",
   "operation": "PAYMENT",
   "fiat": "BRL",
@@ -400,7 +407,7 @@
     "name": "include",
     "in": "query",
     "type": "list",
-    "accepted": ["user", "gatewayUnit", "referral", "transactions", "recharges", "blacklistPhones", "transfers", "bills"],
+    "accepted": ["user", "unit", "referral", "transactions", "recharges", "blacklistPhones", "transfers", "bills"],
     "required": false,
     "description": "Inclui relacionamentos separados por virgula"
   }
