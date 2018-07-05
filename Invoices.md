@@ -69,6 +69,37 @@
     "accepted": ["user", "unit", "referral", "transactions", "recharges", "blacklistPhones", "transfers", "bills"],
     "required": false,
     "description": "Inclui relacionamentos separados por virgula"
+  },
+  {
+    "name": "filters",
+    "in": "query",
+    "type": "array[json]",
+    "required": false,
+    "description": "Inclui um array com os filtros avançados para limitar a listagem",
+    "definition": [
+      {
+        "name": "field",
+        "type": "string",
+        "required": true,
+        "description": "Nome do campo a ser usado no filtro",
+        "example": "status"
+      },
+      {
+        "name": "operation",
+        "type": "list",
+        "required": true,
+        "accepted": ["=", ">", ">=", "<", "<=", "<>", "in", "nin"],
+        "description": "Operação a ser utilizada na comparação do filtro",
+        "example": "="
+      },
+      {
+        "name": "value",
+        "type": "string|array",
+        "required": true,
+        "description": "Valor para o filtro",
+        "example": "name"
+      }
+    ]
   }
 ]
 ```
